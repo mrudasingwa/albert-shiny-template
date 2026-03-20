@@ -1,0 +1,77 @@
+/* www/styles.css - Custom styles for Albert MEL Dashboard */
+
+/* ── Card polish ──────────────────────────────────────────────────────────── */
+.card {
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.13);
+}
+
+.card-header {
+  border-radius: 0.75rem 0.75rem 0 0 !important;
+  background-color: #f9fafb;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 0.75rem 1.25rem;
+}
+
+/* ── Metric value cards ────────────────────────────────────────────────────── */
+.card.text-bg-primary,
+.card.text-bg-info,
+.card.text-bg-success,
+.card.text-bg-warning,
+.card.text-bg-danger,
+.card.text-bg-secondary {
+  border-radius: 0.75rem;
+}
+
+/* ── Navbar ─────────────────────────────────────────────────────────────────── */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+/* ── Upload panel ────────────────────────────────────────────────────────────── */
+.shiny-input-container .btn-file {
+  background-color: #2C7BE5;
+  border-color: #2C7BE5;
+  color: #fff;
+}
+
+.shiny-input-container .btn-file:hover {
+  background-color: #1a6fd4;
+}
+
+/* ── Page headings ──────────────────────────────────────────────────────────── */
+h4.text-secondary {
+  font-weight: 600;
+  border-left: 4px solid #2C7BE5;
+  padding-left: 0.75rem;
+}
+
+/* ── DT tables ───────────────────────────────────────────────────────────────── */
+.dataTables_wrapper .dataTables_filter input {
+  border-radius: 0.5rem;
+  border: 1px solid #dee2e6;
+  padding: 0.25rem 0.5rem;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────────────────── */
+.shiny-footer {
+  background-color: #f9fafb;
+}
+
+/* ── Responsive tweaks ───────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .display-6 {
+    font-size: 1.4rem !important;
+  }
+}
